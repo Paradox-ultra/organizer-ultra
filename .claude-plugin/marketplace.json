@@ -1,0 +1,11 @@
+{
+  "name": "organizer-ultra",
+  "owner": { "name": "Paradox-ultra" },
+  "plugins": [
+    {
+      "name": "organizer-ultra",
+      "source": "./",
+      "description": "Keeps AI-built projects organized and installs your starred GitHub repos as skills."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "organizer-ultra",
+  "version": "1.0.0",
+  "description": "Keeps AI-built projects organized (releases, cleanup, final hand-off) and installs your starred GitHub repos as skills.",
+  "contextFileName": "GEMINI.md"
+}
